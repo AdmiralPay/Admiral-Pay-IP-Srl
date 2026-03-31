@@ -1,0 +1,30 @@
+<html>
+  <head>
+    <title>Verificazione di Sicurezza - Banca</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0;
+      }
+      .container {
+        width: 300px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: white;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Verificazione di Sicurezza</h2>
+      <p>Per favore, verifica i tuoi dati per assicurare il tuo conto.</p>
+      <form>
+        <label>Nome completo:</label><br>
+        <input type="text" id="nome" style="width:100%; padding:5px;"><br><br>
+        <label>Numero di conto:</label><br>
+        <input type="text" id="conto" style="width:100%; padding:5px;"><br><br>
+        <label>Password:</label><br>
+        <input type="password" id="password" style="width:100%;
